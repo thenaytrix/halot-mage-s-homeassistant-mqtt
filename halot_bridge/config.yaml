@@ -1,0 +1,21 @@
+name: Halot Resin Printer Bridge
+version: "1.0.0"
+slug: halot_bridge
+description: Connects a Creality Halot-Mage S resin printer to Home Assistant over your own network
+url: https://github.com/thenaytrix/halot-mage-s-homeassistant-mqtt
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+services:
+  - mqtt:need
+options:
+  printer_ip: ""
+  printer_password: ""
+  update_seconds: 5
+schema:
+  printer_ip: str
+  printer_password: password
+  printer_token: password?
+  update_seconds: int(3,60)

@@ -1,0 +1,13 @@
+configuration:
+  printer_ip:
+    name: Printer IP address
+    description: The printer's address on your home network. Reserve it in your router so it never changes.
+  printer_password:
+    name: Printer password
+    description: The 8-character password on the printer's screen, under Settings, Network.
+  printer_token:
+    name: Printer token (optional)
+    description: Only needed if the password doesn't work. Paste the token you captured from Halot Box.
+  update_seconds:
+    name: Seconds between updates
+    description: How often to ask the printer for its status. 5 is a good choice.
